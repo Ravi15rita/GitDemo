@@ -1,0 +1,28 @@
+{
+  "specs": {},
+  "functional_spec_count": {},
+  "testsuites": [
+    {
+      "cases": [
+        {
+          "classname": "test_e2eTestFramework",
+          "name": "test_e2e",
+          "developer": "-",
+          "test_description": "",
+          "status": "Failed",
+          "logs": "<ul style='list-style-type: none; padding: 0;'></ul>",
+          "details": "Message: TypeError: LoginPage.login() missing 2 required positional arguments: 'username' and 'password'\nDetails: browserInstance = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"d20a75ba18786c3bb7fb1d0e6d715577\")>\n\n    def test_e2e(browserInstance):\n    \n        driver = browserInstance\n        driver.get(\"https://rahulshettyacademy.com/loginpagePractise/\")\n        driver.maximize_window()\n        loginPage = LoginPage(driver)\n>       shop_page = loginPage.login()\n                    ^^^^^^^^^^^^^^^^^\nE       TypeError: LoginPage.login() missing 2 required positional arguments: 'username' and 'password'\n\ntest_e2eTestFramework.py:15: TypeError",
+          "functional_specifications": [],
+          "categories": []
+        }
+      ]
+    }
+  ],
+  "test_environment": "Development",
+  "timestamp": "26 Sep 2025, 14:45",
+  "img_url": "https://icon.icepanel.io/Technology/svg/pytest.svg",
+  "test_status": "complete",
+  "report_title": "pytest HTML Report",
+  "category_count": {},
+  "all_categories": []
+}
